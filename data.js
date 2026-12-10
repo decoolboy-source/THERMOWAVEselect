@@ -22,7 +22,7 @@ const DATABASE = {
      "capacityField": "areaMax",
      "capacityUnit": "m²",
      "capacityLabel": "Diện tích trao đổi nhiệt cần (m² max)",
-     "note": "Kích thước: L=250-4000mm tuỳ model (số tấm điều chỉnh được). Áp suất -1/30 bar.",
+     "note": "Kích thước: L=250-4000mm tùy model (số tấm điều chỉnh được). Áp suất -1/30 bar.",
      "models": [
       {
        "model": "TL90",
@@ -222,7 +222,7 @@ const DATABASE = {
      "capacityField": "areaMax",
      "capacityUnit": "m²",
      "capacityLabel": "Diện tích trao đổi nhiệt cần (m² max)",
-     "note": "Bộ máy tiêu chuẩn hoá, áp suất -1/25 bar.",
+     "note": "Bộ máy tiêu chuẩn hóa, áp suất -1/25 bar.",
      "models": [
       {
        "model": "TL0090",

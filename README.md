@@ -55,8 +55,8 @@ Repo GitHub `decoolboy-source/THERMOWAVEselect`, GitHub Pages từ nhánh `main`
 App chạy tại `/THERMOWAVEselect/` chung origin với site chính và các app khác, nên:
 
 - Service worker đăng ký tương đối `./sw.js`, scope `./`.
-- Cache tên `THERMOWAVEselect-v<số>`; khi kích hoạt chỉ xoá cache có tiền tố này.
-- Khoá localStorage có tiền tố `THERMOWAVEselect:`.
+- Cache tên `THERMOWAVEselect-v<số>`; khi kích hoạt chỉ xóa cache có tiền tố này.
+- Khóa localStorage có tiền tố `THERMOWAVEselect:`.
 - File xuất dữ liệu `THERMOWAVEselect_YYYYMMDD.json` (`app: "THERMOWAVEselect"`, `schemaVersion: 1`).
 
 Cập nhật: sửa code/dữ liệu, tăng `CACHE_NAME` trong `sw.js` và `BUILD_VERSION` trong
@@ -76,5 +76,5 @@ Màu chủ đạo xanh chung cho mọi công cụ (màu nhóm bay hơi, đá v�
 
 ### 2026-11-26.1 — bản đầu `THERMOWAVEselect-v1`
 
-Tách từ EEselect: chỉ dữ liệu Thermowave (Thermowave — thermolineVario Plate Heat Exchangers); khoá lưu trữ, cache,
+Tách từ EEselect: chỉ dữ liệu Thermowave (Thermowave — thermolineVario Plate Heat Exchangers); khóa lưu trữ, cache,
 file xuất dữ liệu dùng tiền tố `THERMOWAVEselect`.
